@@ -1,4 +1,15 @@
 {
- "updated": 1797164627,
- "deals": []
+ "updated": 1797169983,
+ "deals": [
+  {
+   "n": 2,
+   "title": "DKNY Hombres Camiseta de Manga Larga Azul Marino/Gris Oscuro/Negro Paquete de 3 Medio",
+   "price": 28.78,
+   "old": 65.0,
+   "pct": 56,
+   "url": "https://btz.es/5DGRtoW",
+   "img": "https://cdn4.telesco.pe/file/MqfrWQni1KXEbzUj6XCScSoI8RqOS6TKyWOMvn9xlXl8tuvVxUxrDShasm8AWT7nTi3BpLOhrJ3eMWmgMFxHu77VmSskIcnyjtyfUblY5aiixZS5oLsli18xXQjRR7XMpBtoBe_DDVPPx9z_1Wxy5mFaqlhUHbi_iu9_HC74k7IHn5vw4TU8JwQTcRhJmIZ6JYmYGizqttL4uwgz3gDwo0gEkyDagtQI-KO4WwatG6rBvmcdSczWDF32CcDbrFN9s6LmNtFDEpqhYB_w6CIIEreytIIxv25dm9KdLWzRulffiTiiGLuHm9f1YstbuAqDH9G7A0dbhc0pmyQTPnoGKw.jpg",
+   "ts": 1797169962
+  }
+ ]
 }
