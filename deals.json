@@ -1,4 +1,15 @@
 {
- "updated": 1797154398,
- "deals": []
+ "updated": 1797164583,
+ "deals": [
+  {
+   "n": 1,
+   "title": "Prueba monitor 27 pulgadas",
+   "price": 129.99,
+   "old": 429.0,
+   "pct": 70,
+   "url": "https://www.chollometro.com",
+   "img": null,
+   "ts": 1797114504
+  }
+ ]
 }
